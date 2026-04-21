@@ -1,0 +1,17 @@
+{
+  "name": "current-cli",
+  "version": "1.0.0",
+  "type": "module",
+  "bin": {
+    "current": "./current.mjs"
+  },
+  "scripts": {
+    "link": "npm link"
+  },
+  "dependencies": {
+    "date-fns": "^3.6.0"
+  },
+  "devDependencies": {
+    "yargs": "^17.7.2"
+  }
+}
